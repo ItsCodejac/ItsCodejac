@@ -1,7 +1,7 @@
 # COJAC
 **AI-Native Systems Builder · Security Researcher · Content Producer**
 
-github.com/ItsCodejac · cojacproduction@gmail.com · United States 
+github.com/ItsCodejac · cojacproduction@gmail.com · United States
 
 ---
 
@@ -52,7 +52,7 @@ Content strategy and production for major YouTube channels including **Airrack**
 **Founder — Cojac Productions** · 12 years
 Independent video and software studio. 4,000+ videos delivered; 9B+ cumulative views. Built internal AI-assisted tooling for channel management and production.
 
-**Channel Management — BBTV** · 1 1/2 years
+**Channel Management — BBTV** · 10 years
 Managed and optimized partner channels at a major MCN. Won a Fair Use litigation case; VidCon speaker; product feedback influenced Adobe Premiere Pro features.
 
 ---
